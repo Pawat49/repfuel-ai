@@ -1,0 +1,172 @@
+[
+  {
+    "id": "bench_press",
+    "name_th": "เบนช์เพรส (Bench Press)",
+    "name_en": "Barbell Bench Press",
+    "category": "upper_push",
+    "is_compound": true,
+    "nuzzo_slope": 0.96,
+    "fatigue_decay_base": 0.145,
+    "glycogen_sensitivity": 1.0,
+    "sleep_sensitivity": 1.05,
+    "bw_ratio": {
+      "male": { "beginner": 0.65, "intermediate": 1.05, "advanced": 1.45 },
+      "female": { "beginner": 0.35, "intermediate": 0.60, "advanced": 0.90 }
+    },
+    "default_weight_kg": 50,
+    "recommended_rest_sec": 180
+  },
+  {
+    "id": "incline_db_press",
+    "name_th": "อินไคลน์ดัมเบลเพรส (Incline DB Press)",
+    "name_en": "Incline Dumbbell Press",
+    "category": "upper_push",
+    "is_compound": true,
+    "nuzzo_slope": 1.02,
+    "fatigue_decay_base": 0.155,
+    "glycogen_sensitivity": 0.95,
+    "sleep_sensitivity": 1.0,
+    "bw_ratio": {
+      "male": { "beginner": 0.50, "intermediate": 0.85, "advanced": 1.15 },
+      "female": { "beginner": 0.28, "intermediate": 0.48, "advanced": 0.72 }
+    },
+    "default_weight_kg": 36,
+    "recommended_rest_sec": 150
+  },
+  {
+    "id": "squat",
+    "name_th": "สควอท (Barbell Squat)",
+    "name_en": "Barbell Back Squat",
+    "category": "lower_compound",
+    "is_compound": true,
+    "nuzzo_slope": 1.08,
+    "fatigue_decay_base": 0.17,
+    "glycogen_sensitivity": 1.28,
+    "sleep_sensitivity": 1.2,
+    "bw_ratio": {
+      "male": { "beginner": 0.90, "intermediate": 1.45, "advanced": 1.95 },
+      "female": { "beginner": 0.58, "intermediate": 0.98, "advanced": 1.38 }
+    },
+    "default_weight_kg": 80,
+    "recommended_rest_sec": 210
+  },
+  {
+    "id": "deadlift",
+    "name_th": "เดดลิฟต์ (Deadlift)",
+    "name_en": "Conventional Deadlift",
+    "category": "lower_compound",
+    "is_compound": true,
+    "nuzzo_slope": 0.94,
+    "fatigue_decay_base": 0.185,
+    "glycogen_sensitivity": 1.25,
+    "sleep_sensitivity": 1.28,
+    "bw_ratio": {
+      "male": { "beginner": 1.10, "intermediate": 1.75, "advanced": 2.35 },
+      "female": { "beginner": 0.72, "intermediate": 1.20, "advanced": 1.65 }
+    },
+    "default_weight_kg": 100,
+    "recommended_rest_sec": 240
+  },
+  {
+    "id": "rdl",
+    "name_th": "โรมาเนียนเดดลิฟต์ (RDL)",
+    "name_en": "Romanian Deadlift",
+    "category": "lower_compound",
+    "is_compound": true,
+    "nuzzo_slope": 1.05,
+    "fatigue_decay_base": 0.16,
+    "glycogen_sensitivity": 1.18,
+    "sleep_sensitivity": 1.1,
+    "bw_ratio": {
+      "male": { "beginner": 0.80, "intermediate": 1.30, "advanced": 1.75 },
+      "female": { "beginner": 0.55, "intermediate": 0.92, "advanced": 1.28 }
+    },
+    "default_weight_kg": 70,
+    "recommended_rest_sec": 180
+  },
+  {
+    "id": "ohp",
+    "name_th": "โอเวอร์เฮดเพรส (OHP)",
+    "name_en": "Barbell Overhead Press",
+    "category": "upper_push",
+    "is_compound": true,
+    "nuzzo_slope": 0.92,
+    "fatigue_decay_base": 0.165,
+    "glycogen_sensitivity": 0.95,
+    "sleep_sensitivity": 1.08,
+    "bw_ratio": {
+      "male": { "beginner": 0.42, "intermediate": 0.68, "advanced": 0.95 },
+      "female": { "beginner": 0.24, "intermediate": 0.40, "advanced": 0.58 }
+    },
+    "default_weight_kg": 35,
+    "recommended_rest_sec": 180
+  },
+  {
+    "id": "barbell_row",
+    "name_th": "บาร์เบลโรว์ (Barbell Row)",
+    "name_en": "Bent-Over Barbell Row",
+    "category": "upper_pull",
+    "is_compound": true,
+    "nuzzo_slope": 1.04,
+    "fatigue_decay_base": 0.145,
+    "glycogen_sensitivity": 1.08,
+    "sleep_sensitivity": 1.0,
+    "bw_ratio": {
+      "male": { "beginner": 0.60, "intermediate": 0.98, "advanced": 1.32 },
+      "female": { "beginner": 0.36, "intermediate": 0.60, "advanced": 0.85 }
+    },
+    "default_weight_kg": 55,
+    "recommended_rest_sec": 150
+  },
+  {
+    "id": "lat_pulldown",
+    "name_th": "แลตพูลดาวน์ (Lat Pulldown)",
+    "name_en": "Cable Lat Pulldown",
+    "category": "upper_pull",
+    "is_compound": true,
+    "nuzzo_slope": 1.06,
+    "fatigue_decay_base": 0.135,
+    "glycogen_sensitivity": 0.95,
+    "sleep_sensitivity": 0.92,
+    "bw_ratio": {
+      "male": { "beginner": 0.65, "intermediate": 1.00, "advanced": 1.32 },
+      "female": { "beginner": 0.42, "intermediate": 0.66, "advanced": 0.92 }
+    },
+    "default_weight_kg": 50,
+    "recommended_rest_sec": 120
+  },
+  {
+    "id": "leg_press",
+    "name_th": "เลกเพรส (Leg Press)",
+    "name_en": "45-Degree Leg Press",
+    "category": "lower_compound",
+    "is_compound": true,
+    "nuzzo_slope": 1.24,
+    "fatigue_decay_base": 0.15,
+    "glycogen_sensitivity": 1.25,
+    "sleep_sensitivity": 1.05,
+    "bw_ratio": {
+      "male": { "beginner": 1.60, "intermediate": 2.65, "advanced": 3.60 },
+      "female": { "beginner": 1.10, "intermediate": 1.85, "advanced": 2.60 }
+    },
+    "default_weight_kg": 140,
+    "recommended_rest_sec": 180
+  },
+  {
+    "id": "bicep_curl",
+    "name_th": "ไบเซปเคิร์ล (Bicep Curl)",
+    "name_en": "EZ-Bar / Dumbbell Bicep Curl",
+    "category": "isolation",
+    "is_compound": false,
+    "nuzzo_slope": 1.08,
+    "fatigue_decay_base": 0.13,
+    "glycogen_sensitivity": 0.80,
+    "sleep_sensitivity": 0.82,
+    "bw_ratio": {
+      "male": { "beginner": 0.30, "intermediate": 0.50, "advanced": 0.68 },
+      "female": { "beginner": 0.16, "intermediate": 0.28, "advanced": 0.42 }
+    },
+    "default_weight_kg": 25,
+    "recommended_rest_sec": 90
+  }
+]

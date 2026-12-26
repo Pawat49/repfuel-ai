@@ -1,0 +1,950 @@
+{
+  "project": "RepFuel AI",
+  "trained_at": "2026-12-26T10:27:18.593134+00:00",
+  "dataset": {
+    "total_sets": 35084,
+    "train_sets": 28073,
+    "test_sets": 7011,
+    "sessions": 8500,
+    "exercises": 10,
+    "split_method": "GroupShuffleSplit (grouped by session_id to prevent leakage)",
+    "source_note": "Scientifically calibrated synthetic dataset anchored to peer-reviewed sports science meta-analyses. Live workout logs calibrate individual error."
+  },
+  "selected_model": "Gradient Boosting (Production)",
+  "selected_metrics": {
+    "mae": 0.9242,
+    "rmse": 1.3346,
+    "r2": 0.98294,
+    "within_1_rep_pct": 68.14,
+    "within_2_rep_pct": 87.96,
+    "name": "Gradient Boosting (Production)",
+    "train_time_sec": 15.13
+  },
+  "benchmarks": [
+    {
+      "mae": 2.3887,
+      "rmse": 3.0323,
+      "r2": 0.91191,
+      "within_1_rep_pct": 22.49,
+      "within_2_rep_pct": 48.62,
+      "name": "Ridge Regression (Baseline)",
+      "train_time_sec": 0.03
+    },
+    {
+      "mae": 0.9146,
+      "rmse": 1.3236,
+      "r2": 0.98322,
+      "within_1_rep_pct": 68.64,
+      "within_2_rep_pct": 88.58,
+      "name": "MLP Neural Network",
+      "train_time_sec": 4.47
+    },
+    {
+      "mae": 1.149,
+      "rmse": 1.6571,
+      "r2": 0.97369,
+      "within_1_rep_pct": 60.53,
+      "within_2_rep_pct": 81.77,
+      "name": "Random Forest",
+      "train_time_sec": 5.19
+    },
+    {
+      "mae": 0.9242,
+      "rmse": 1.3346,
+      "r2": 0.98294,
+      "within_1_rep_pct": 68.14,
+      "within_2_rep_pct": 87.96,
+      "name": "Gradient Boosting (Production)",
+      "train_time_sec": 15.13
+    }
+  ],
+  "feature_importances": [
+    {
+      "feature": "load_ratio",
+      "importance": 1.80868,
+      "gini_importance": 0.87177
+    },
+    {
+      "feature": "set_number",
+      "importance": 0.13364,
+      "gini_importance": 0.0698
+    },
+    {
+      "feature": "carbs_per_kg",
+      "importance": 0.02316,
+      "gini_importance": 0.01823
+    },
+    {
+      "feature": "is_female",
+      "importance": 0.01947,
+      "gini_importance": 0.01044
+    },
+    {
+      "feature": "exercise_order",
+      "importance": 0.01271,
+      "gini_importance": 0.00641
+    },
+    {
+      "feature": "nuzzo_slope",
+      "importance": 0.00943,
+      "gini_importance": 0.0058
+    },
+    {
+      "feature": "sleep_hours",
+      "importance": 0.00654,
+      "gini_importance": 0.00542
+    },
+    {
+      "feature": "caffeine_per_kg",
+      "importance": 0.00665,
+      "gini_importance": 0.00382
+    },
+    {
+      "feature": "kcal_per_kg",
+      "importance": 0.00137,
+      "gini_importance": 0.00288
+    },
+    {
+      "feature": "rest_seconds",
+      "importance": 0.00492,
+      "gini_importance": 0.0019
+    },
+    {
+      "feature": "sleep_quality",
+      "importance": 0.00142,
+      "gini_importance": 0.00141
+    },
+    {
+      "feature": "fatigue_decay_base",
+      "importance": 0.0009,
+      "gini_importance": 0.00053
+    },
+    {
+      "feature": "protein_per_kg",
+      "importance": 0.00016,
+      "gini_importance": 0.00049
+    },
+    {
+      "feature": "sleep_sensitivity",
+      "importance": 0.0004,
+      "gini_importance": 0.00029
+    },
+    {
+      "feature": "bodyweight_kg",
+      "importance": 2e-05,
+      "gini_importance": 0.00021
+    },
+    {
+      "feature": "training_level_num",
+      "importance": 0.00033,
+      "gini_importance": 0.00018
+    },
+    {
+      "feature": "fat_per_kg",
+      "importance": 0.0,
+      "gini_importance": 0.00015
+    },
+    {
+      "feature": "glycogen_sensitivity",
+      "importance": 0.0001,
+      "gini_importance": 0.00011
+    },
+    {
+      "feature": "sleep_deficit_x_caffeine",
+      "importance": 0.0,
+      "gini_importance": 9e-05
+    },
+    {
+      "feature": "is_compound",
+      "importance": 0.00013,
+      "gini_importance": 7e-05
+    }
+  ],
+  "rep_range_accuracy": [
+    {
+      "range": "1–5 reps (Heavy Strength)",
+      "count": 1530,
+      "mae": 0.383,
+      "within_1_rep_pct": 95.5
+    },
+    {
+      "range": "6–10 reps (Hypertrophy/Strength)",
+      "count": 1793,
+      "mae": 0.563,
+      "within_1_rep_pct": 84.7
+    },
+    {
+      "range": "11–15 reps (Moderate Endurance)",
+      "count": 1049,
+      "mae": 0.844,
+      "within_1_rep_pct": 66.1
+    },
+    {
+      "range": "16+ reps (High Endurance)",
+      "count": 2636,
+      "mae": 1.516,
+      "within_1_rep_pct": 41.8
+    }
+  ],
+  "calibration_points": [
+    {
+      "actual": 7.3,
+      "predicted": 7.23
+    },
+    {
+      "actual": 8.63,
+      "predicted": 9.98
+    },
+    {
+      "actual": 4.7,
+      "predicted": 5.11
+    },
+    {
+      "actual": 7.16,
+      "predicted": 7.08
+    },
+    {
+      "actual": 16.24,
+      "predicted": 18.51
+    },
+    {
+      "actual": 6.19,
+      "predicted": 7.24
+    },
+    {
+      "actual": 22.33,
+      "predicted": 20.13
+    },
+    {
+      "actual": 31.3,
+      "predicted": 29.86
+    },
+    {
+      "actual": 15.92,
+      "predicted": 16.33
+    },
+    {
+      "actual": 3.79,
+      "predicted": 3.51
+    },
+    {
+      "actual": 19.92,
+      "predicted": 17.4
+    },
+    {
+      "actual": 4.69,
+      "predicted": 4.62
+    },
+    {
+      "actual": 16.15,
+      "predicted": 15.33
+    },
+    {
+      "actual": 8.49,
+      "predicted": 8.54
+    },
+    {
+      "actual": 6.38,
+      "predicted": 6.8
+    },
+    {
+      "actual": 2.03,
+      "predicted": 2.33
+    },
+    {
+      "actual": 3.13,
+      "predicted": 3.92
+    },
+    {
+      "actual": 12.21,
+      "predicted": 11.42
+    },
+    {
+      "actual": 9.14,
+      "predicted": 8.76
+    },
+    {
+      "actual": 2.08,
+      "predicted": 2.27
+    },
+    {
+      "actual": 3.76,
+      "predicted": 3.96
+    },
+    {
+      "actual": 4.24,
+      "predicted": 4.64
+    },
+    {
+      "actual": 4.0,
+      "predicted": 3.51
+    },
+    {
+      "actual": 7.58,
+      "predicted": 8.51
+    },
+    {
+      "actual": 10.17,
+      "predicted": 9.36
+    },
+    {
+      "actual": 6.31,
+      "predicted": 4.68
+    },
+    {
+      "actual": 2.17,
+      "predicted": 2.6
+    },
+    {
+      "actual": 15.9,
+      "predicted": 17.44
+    },
+    {
+      "actual": 6.05,
+      "predicted": 7.0
+    },
+    {
+      "actual": 2.68,
+      "predicted": 2.54
+    },
+    {
+      "actual": 9.8,
+      "predicted": 9.55
+    },
+    {
+      "actual": 8.91,
+      "predicted": 9.76
+    },
+    {
+      "actual": 5.87,
+      "predicted": 6.47
+    },
+    {
+      "actual": 25.91,
+      "predicted": 25.29
+    },
+    {
+      "actual": 42.0,
+      "predicted": 41.09
+    },
+    {
+      "actual": 5.61,
+      "predicted": 5.03
+    },
+    {
+      "actual": 4.01,
+      "predicted": 4.05
+    },
+    {
+      "actual": 19.9,
+      "predicted": 19.45
+    },
+    {
+      "actual": 15.64,
+      "predicted": 17.92
+    },
+    {
+      "actual": 13.12,
+      "predicted": 14.37
+    },
+    {
+      "actual": 6.32,
+      "predicted": 5.42
+    },
+    {
+      "actual": 24.98,
+      "predicted": 25.03
+    },
+    {
+      "actual": 9.39,
+      "predicted": 8.07
+    },
+    {
+      "actual": 32.11,
+      "predicted": 34.29
+    },
+    {
+      "actual": 6.43,
+      "predicted": 5.27
+    },
+    {
+      "actual": 10.34,
+      "predicted": 11.66
+    },
+    {
+      "actual": 12.88,
+      "predicted": 11.54
+    },
+    {
+      "actual": 13.94,
+      "predicted": 15.51
+    },
+    {
+      "actual": 6.53,
+      "predicted": 6.95
+    },
+    {
+      "actual": 40.24,
+      "predicted": 40.97
+    },
+    {
+      "actual": 2.37,
+      "predicted": 2.93
+    },
+    {
+      "actual": 11.17,
+      "predicted": 14.83
+    },
+    {
+      "actual": 9.74,
+      "predicted": 9.62
+    },
+    {
+      "actual": 10.92,
+      "predicted": 11.18
+    },
+    {
+      "actual": 5.3,
+      "predicted": 3.75
+    },
+    {
+      "actual": 5.95,
+      "predicted": 6.51
+    },
+    {
+      "actual": 25.31,
+      "predicted": 24.6
+    },
+    {
+      "actual": 22.27,
+      "predicted": 22.33
+    },
+    {
+      "actual": 9.47,
+      "predicted": 9.22
+    },
+    {
+      "actual": 15.72,
+      "predicted": 14.95
+    },
+    {
+      "actual": 5.75,
+      "predicted": 5.44
+    },
+    {
+      "actual": 23.07,
+      "predicted": 24.46
+    },
+    {
+      "actual": 6.72,
+      "predicted": 6.65
+    },
+    {
+      "actual": 35.15,
+      "predicted": 35.65
+    },
+    {
+      "actual": 12.05,
+      "predicted": 12.24
+    },
+    {
+      "actual": 8.3,
+      "predicted": 6.81
+    },
+    {
+      "actual": 40.79,
+      "predicted": 39.27
+    },
+    {
+      "actual": 4.55,
+      "predicted": 4.75
+    },
+    {
+      "actual": 8.6,
+      "predicted": 7.51
+    },
+    {
+      "actual": 28.8,
+      "predicted": 27.35
+    },
+    {
+      "actual": 12.13,
+      "predicted": 12.91
+    },
+    {
+      "actual": 3.0,
+      "predicted": 3.3
+    },
+    {
+      "actual": 18.83,
+      "predicted": 21.39
+    },
+    {
+      "actual": 11.35,
+      "predicted": 11.1
+    },
+    {
+      "actual": 28.98,
+      "predicted": 33.16
+    },
+    {
+      "actual": 22.27,
+      "predicted": 22.64
+    },
+    {
+      "actual": 4.85,
+      "predicted": 5.63
+    },
+    {
+      "actual": 15.07,
+      "predicted": 14.3
+    },
+    {
+      "actual": 11.79,
+      "predicted": 11.93
+    },
+    {
+      "actual": 23.62,
+      "predicted": 22.74
+    },
+    {
+      "actual": 19.6,
+      "predicted": 20.67
+    },
+    {
+      "actual": 4.35,
+      "predicted": 4.93
+    },
+    {
+      "actual": 18.88,
+      "predicted": 18.7
+    },
+    {
+      "actual": 15.17,
+      "predicted": 18.03
+    },
+    {
+      "actual": 15.41,
+      "predicted": 13.75
+    },
+    {
+      "actual": 20.83,
+      "predicted": 21.93
+    },
+    {
+      "actual": 5.14,
+      "predicted": 5.83
+    },
+    {
+      "actual": 42.0,
+      "predicted": 42.0
+    },
+    {
+      "actual": 7.92,
+      "predicted": 7.74
+    },
+    {
+      "actual": 13.65,
+      "predicted": 13.45
+    },
+    {
+      "actual": 14.0,
+      "predicted": 12.62
+    },
+    {
+      "actual": 20.73,
+      "predicted": 20.41
+    },
+    {
+      "actual": 27.07,
+      "predicted": 27.88
+    },
+    {
+      "actual": 5.82,
+      "predicted": 6.73
+    },
+    {
+      "actual": 4.31,
+      "predicted": 4.73
+    },
+    {
+      "actual": 4.71,
+      "predicted": 4.34
+    },
+    {
+      "actual": 30.43,
+      "predicted": 31.59
+    },
+    {
+      "actual": 3.21,
+      "predicted": 3.91
+    },
+    {
+      "actual": 8.66,
+      "predicted": 7.26
+    },
+    {
+      "actual": 18.95,
+      "predicted": 17.82
+    },
+    {
+      "actual": 5.91,
+      "predicted": 5.78
+    },
+    {
+      "actual": 27.49,
+      "predicted": 27.23
+    },
+    {
+      "actual": 13.08,
+      "predicted": 12.24
+    },
+    {
+      "actual": 30.45,
+      "predicted": 32.96
+    },
+    {
+      "actual": 3.7,
+      "predicted": 3.47
+    },
+    {
+      "actual": 9.7,
+      "predicted": 10.67
+    },
+    {
+      "actual": 5.47,
+      "predicted": 5.32
+    },
+    {
+      "actual": 7.39,
+      "predicted": 8.03
+    },
+    {
+      "actual": 7.02,
+      "predicted": 7.03
+    },
+    {
+      "actual": 10.82,
+      "predicted": 10.67
+    },
+    {
+      "actual": 5.79,
+      "predicted": 5.79
+    },
+    {
+      "actual": 32.76,
+      "predicted": 30.37
+    },
+    {
+      "actual": 9.27,
+      "predicted": 8.51
+    },
+    {
+      "actual": 9.26,
+      "predicted": 9.09
+    },
+    {
+      "actual": 11.07,
+      "predicted": 10.77
+    },
+    {
+      "actual": 7.95,
+      "predicted": 8.29
+    },
+    {
+      "actual": 2.21,
+      "predicted": 2.64
+    },
+    {
+      "actual": 3.22,
+      "predicted": 3.91
+    },
+    {
+      "actual": 12.81,
+      "predicted": 12.23
+    },
+    {
+      "actual": 13.53,
+      "predicted": 14.82
+    },
+    {
+      "actual": 41.83,
+      "predicted": 36.94
+    },
+    {
+      "actual": 2.51,
+      "predicted": 2.44
+    },
+    {
+      "actual": 15.12,
+      "predicted": 14.54
+    },
+    {
+      "actual": 10.78,
+      "predicted": 12.22
+    },
+    {
+      "actual": 6.0,
+      "predicted": 6.71
+    },
+    {
+      "actual": 33.14,
+      "predicted": 29.65
+    },
+    {
+      "actual": 1.71,
+      "predicted": 1.78
+    },
+    {
+      "actual": 4.95,
+      "predicted": 4.28
+    },
+    {
+      "actual": 11.56,
+      "predicted": 12.12
+    },
+    {
+      "actual": 2.16,
+      "predicted": 2.17
+    },
+    {
+      "actual": 15.16,
+      "predicted": 15.13
+    },
+    {
+      "actual": 3.36,
+      "predicted": 3.67
+    },
+    {
+      "actual": 7.52,
+      "predicted": 6.99
+    },
+    {
+      "actual": 26.85,
+      "predicted": 28.36
+    },
+    {
+      "actual": 31.52,
+      "predicted": 29.5
+    },
+    {
+      "actual": 2.04,
+      "predicted": 2.32
+    },
+    {
+      "actual": 3.51,
+      "predicted": 3.64
+    },
+    {
+      "actual": 25.47,
+      "predicted": 25.15
+    },
+    {
+      "actual": 8.45,
+      "predicted": 8.08
+    },
+    {
+      "actual": 12.87,
+      "predicted": 13.35
+    },
+    {
+      "actual": 13.47,
+      "predicted": 12.91
+    },
+    {
+      "actual": 12.39,
+      "predicted": 13.98
+    },
+    {
+      "actual": 11.38,
+      "predicted": 12.11
+    },
+    {
+      "actual": 6.62,
+      "predicted": 6.91
+    },
+    {
+      "actual": 13.71,
+      "predicted": 14.31
+    },
+    {
+      "actual": 29.85,
+      "predicted": 28.64
+    },
+    {
+      "actual": 31.74,
+      "predicted": 29.63
+    },
+    {
+      "actual": 6.66,
+      "predicted": 6.33
+    },
+    {
+      "actual": 6.41,
+      "predicted": 6.95
+    },
+    {
+      "actual": 2.51,
+      "predicted": 2.34
+    },
+    {
+      "actual": 3.33,
+      "predicted": 3.74
+    },
+    {
+      "actual": 7.51,
+      "predicted": 6.08
+    },
+    {
+      "actual": 2.7,
+      "predicted": 3.03
+    },
+    {
+      "actual": 6.45,
+      "predicted": 6.39
+    },
+    {
+      "actual": 16.12,
+      "predicted": 17.22
+    },
+    {
+      "actual": 10.58,
+      "predicted": 10.82
+    },
+    {
+      "actual": 10.77,
+      "predicted": 10.04
+    },
+    {
+      "actual": 5.96,
+      "predicted": 6.76
+    },
+    {
+      "actual": 37.21,
+      "predicted": 32.68
+    },
+    {
+      "actual": 14.11,
+      "predicted": 13.83
+    },
+    {
+      "actual": 14.55,
+      "predicted": 14.67
+    },
+    {
+      "actual": 6.02,
+      "predicted": 6.5
+    },
+    {
+      "actual": 3.31,
+      "predicted": 3.19
+    },
+    {
+      "actual": 12.7,
+      "predicted": 12.85
+    },
+    {
+      "actual": 1.56,
+      "predicted": 1.09
+    },
+    {
+      "actual": 2.74,
+      "predicted": 3.38
+    },
+    {
+      "actual": 7.03,
+      "predicted": 7.6
+    },
+    {
+      "actual": 7.95,
+      "predicted": 8.58
+    },
+    {
+      "actual": 7.7,
+      "predicted": 7.9
+    },
+    {
+      "actual": 41.06,
+      "predicted": 42.0
+    },
+    {
+      "actual": 3.9,
+      "predicted": 3.47
+    },
+    {
+      "actual": 3.86,
+      "predicted": 3.38
+    },
+    {
+      "actual": 9.12,
+      "predicted": 8.78
+    },
+    {
+      "actual": 2.07,
+      "predicted": 1.92
+    },
+    {
+      "actual": 2.48,
+      "predicted": 3.05
+    },
+    {
+      "actual": 3.55,
+      "predicted": 3.04
+    },
+    {
+      "actual": 31.26,
+      "predicted": 35.25
+    },
+    {
+      "actual": 13.77,
+      "predicted": 14.4
+    },
+    {
+      "actual": 26.84,
+      "predicted": 27.44
+    },
+    {
+      "actual": 10.67,
+      "predicted": 9.74
+    }
+  ],
+  "references": [
+    {
+      "title": "Repetitions-to-Failure vs %1RM Meta-Regression",
+      "authors": "Nuzzo, J. L. et al. (2023)",
+      "journal": "Sports Medicine",
+      "finding": "Exercise type strongly moderates reps-to-failure curves at identical %1RM; multi-joint leg exercises differ significantly from bench press."
+    },
+    {
+      "title": "Caffeine Effects on Resistance Exercise & Muscular Endurance",
+      "authors": "Grgic, J. et al. (2019, 2020)",
+      "journal": "ISSN Position Stand / Sports Medicine",
+      "finding": "Acute caffeine (3–6 mg/kg) improves muscular endurance (repetitions to failure) with small-to-moderate effect sizes, amplified in later sets."
+    },
+    {
+      "title": "Sleep Deprivation & Caffeine Rescue in Resistance Training",
+      "authors": "Cook, C. J., Kilduff, L. P. et al.",
+      "journal": "Physiology & Behavior / Sports Science",
+      "finding": "Partial sleep restriction reduces voluntary CNS drive and total repetitions; caffeine partially restores performance toward baseline."
+    },
+    {
+      "title": "Sex Differences in Fatigability & Muscular Endurance",
+      "authors": "Hunter, S. K. (2016) / WKU & RTF Sex Studies",
+      "journal": "Acta Physiologica / Exercise and Sport Sciences Reviews",
+      "finding": "Similar RTF near maximal loads (~80%+ 1RM), whereas females often exhibit greater fatigue resistance and lower between-set drop-off at submaximal loads."
+    },
+    {
+      "title": "Carbohydrate Availability & High-Intensity Resistance Training",
+      "authors": "Henselmans, M. et al. (2022) Systematic Review",
+      "journal": "Sports Medicine - Open / Nutrients",
+      "finding": "Adequate pre-session carbohydrate supports glycolytic flux and volume during high-effort resistance training to failure."
+    },
+    {
+      "title": "Submaximal 1RM Prediction Equations",
+      "authors": "Brzycki (1993) & Epley (1985)",
+      "journal": "JOPERD / Boyd Epley Strength Testing",
+      "finding": "Classic load-repetition formulas accurate in low-to-moderate repetition brackets (<=10 reps)."
+    }
+  ],
+  "model_bundle_kb": 219.6
+}
