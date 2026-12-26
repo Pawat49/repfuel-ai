@@ -168,5 +168,22 @@
     },
     "default_weight_kg": 25,
     "recommended_rest_sec": 90
+  },
+  {
+    "id": "cable_crunch",
+    "name_th": "เคเบิลครันช์ (Cable Crunch)",
+    "name_en": "Kneeling Cable Crunch",
+    "category": "core",
+    "is_compound": false,
+    "nuzzo_slope": 1.12,
+    "fatigue_decay_base": 0.135,
+    "glycogen_sensitivity": 0.85,
+    "sleep_sensitivity": 0.82,
+    "bw_ratio": {
+      "male": { "beginner": 0.48, "intermediate": 0.78, "advanced": 1.12 },
+      "female": { "beginner": 0.30, "intermediate": 0.50, "advanced": 0.74 }
+    },
+    "default_weight_kg": 40,
+    "recommended_rest_sec": 75
   }
 ]

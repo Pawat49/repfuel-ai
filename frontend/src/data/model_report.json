@@ -1,143 +1,148 @@
 {
   "project": "RepFuel AI",
-  "trained_at": "2026-12-26T10:27:18.593134+00:00",
+  "trained_at": "2026-12-26T10:54:36.162847+00:00",
   "dataset": {
     "total_sets": 35084,
     "train_sets": 28073,
     "test_sets": 7011,
     "sessions": 8500,
-    "exercises": 10,
+    "exercises": 11,
     "split_method": "GroupShuffleSplit (grouped by session_id to prevent leakage)",
     "source_note": "Scientifically calibrated synthetic dataset anchored to peer-reviewed sports science meta-analyses. Live workout logs calibrate individual error."
   },
   "selected_model": "Gradient Boosting (Production)",
   "selected_metrics": {
-    "mae": 0.9242,
-    "rmse": 1.3346,
-    "r2": 0.98294,
-    "within_1_rep_pct": 68.14,
-    "within_2_rep_pct": 87.96,
+    "mae": 0.9217,
+    "rmse": 1.3196,
+    "r2": 0.98344,
+    "within_1_rep_pct": 68.04,
+    "within_2_rep_pct": 88.28,
     "name": "Gradient Boosting (Production)",
-    "train_time_sec": 15.13
+    "train_time_sec": 10.59
   },
   "benchmarks": [
     {
-      "mae": 2.3887,
-      "rmse": 3.0323,
-      "r2": 0.91191,
-      "within_1_rep_pct": 22.49,
-      "within_2_rep_pct": 48.62,
+      "mae": 2.3906,
+      "rmse": 3.0379,
+      "r2": 0.91221,
+      "within_1_rep_pct": 22.22,
+      "within_2_rep_pct": 48.41,
       "name": "Ridge Regression (Baseline)",
       "train_time_sec": 0.03
     },
     {
-      "mae": 0.9146,
-      "rmse": 1.3236,
-      "r2": 0.98322,
-      "within_1_rep_pct": 68.64,
-      "within_2_rep_pct": 88.58,
+      "mae": 0.9184,
+      "rmse": 1.3142,
+      "r2": 0.98357,
+      "within_1_rep_pct": 68.29,
+      "within_2_rep_pct": 88.52,
       "name": "MLP Neural Network",
-      "train_time_sec": 4.47
+      "train_time_sec": 3.4
     },
     {
-      "mae": 1.149,
-      "rmse": 1.6571,
-      "r2": 0.97369,
-      "within_1_rep_pct": 60.53,
-      "within_2_rep_pct": 81.77,
+      "mae": 1.147,
+      "rmse": 1.6554,
+      "r2": 0.97393,
+      "within_1_rep_pct": 60.56,
+      "within_2_rep_pct": 82.37,
       "name": "Random Forest",
-      "train_time_sec": 5.19
+      "train_time_sec": 3.22
     },
     {
-      "mae": 0.9242,
-      "rmse": 1.3346,
-      "r2": 0.98294,
-      "within_1_rep_pct": 68.14,
-      "within_2_rep_pct": 87.96,
+      "mae": 0.9217,
+      "rmse": 1.3196,
+      "r2": 0.98344,
+      "within_1_rep_pct": 68.04,
+      "within_2_rep_pct": 88.28,
       "name": "Gradient Boosting (Production)",
-      "train_time_sec": 15.13
+      "train_time_sec": 10.59
     }
   ],
   "feature_importances": [
     {
       "feature": "load_ratio",
-      "importance": 1.80868,
-      "gini_importance": 0.87177
+      "importance": 1.81144,
+      "gini_importance": 0.8699
     },
     {
       "feature": "set_number",
-      "importance": 0.13364,
-      "gini_importance": 0.0698
+      "importance": 0.1374,
+      "gini_importance": 0.07228
     },
     {
       "feature": "carbs_per_kg",
-      "importance": 0.02316,
-      "gini_importance": 0.01823
+      "importance": 0.02326,
+      "gini_importance": 0.0181
     },
     {
       "feature": "is_female",
-      "importance": 0.01947,
-      "gini_importance": 0.01044
-    },
-    {
-      "feature": "exercise_order",
-      "importance": 0.01271,
-      "gini_importance": 0.00641
+      "importance": 0.02048,
+      "gini_importance": 0.01042
     },
     {
       "feature": "nuzzo_slope",
-      "importance": 0.00943,
-      "gini_importance": 0.0058
+      "importance": 0.0115,
+      "gini_importance": 0.00619
+    },
+    {
+      "feature": "exercise_order",
+      "importance": 0.01187,
+      "gini_importance": 0.00606
     },
     {
       "feature": "sleep_hours",
-      "importance": 0.00654,
-      "gini_importance": 0.00542
+      "importance": 0.00624,
+      "gini_importance": 0.00506
     },
     {
       "feature": "caffeine_per_kg",
-      "importance": 0.00665,
-      "gini_importance": 0.00382
+      "importance": 0.00673,
+      "gini_importance": 0.00378
     },
     {
       "feature": "kcal_per_kg",
-      "importance": 0.00137,
-      "gini_importance": 0.00288
+      "importance": 0.00122,
+      "gini_importance": 0.00293
     },
     {
       "feature": "rest_seconds",
-      "importance": 0.00492,
-      "gini_importance": 0.0019
+      "importance": 0.00531,
+      "gini_importance": 0.00195
     },
     {
       "feature": "sleep_quality",
-      "importance": 0.00142,
-      "gini_importance": 0.00141
+      "importance": 0.00153,
+      "gini_importance": 0.00133
     },
     {
       "feature": "fatigue_decay_base",
-      "importance": 0.0009,
-      "gini_importance": 0.00053
+      "importance": 0.00078,
+      "gini_importance": 0.00051
     },
     {
       "feature": "protein_per_kg",
-      "importance": 0.00016,
+      "importance": 0.00017,
       "gini_importance": 0.00049
     },
     {
       "feature": "sleep_sensitivity",
       "importance": 0.0004,
-      "gini_importance": 0.00029
-    },
-    {
-      "feature": "bodyweight_kg",
-      "importance": 2e-05,
       "gini_importance": 0.00021
     },
     {
       "feature": "training_level_num",
-      "importance": 0.00033,
-      "gini_importance": 0.00018
+      "importance": 0.00035,
+      "gini_importance": 0.00019
+    },
+    {
+      "feature": "bodyweight_kg",
+      "importance": 0.0,
+      "gini_importance": 0.00017
+    },
+    {
+      "feature": "glycogen_sensitivity",
+      "importance": 0.00017,
+      "gini_importance": 0.00016
     },
     {
       "feature": "fat_per_kg",
@@ -145,719 +150,714 @@
       "gini_importance": 0.00015
     },
     {
-      "feature": "glycogen_sensitivity",
-      "importance": 0.0001,
-      "gini_importance": 0.00011
-    },
-    {
       "feature": "sleep_deficit_x_caffeine",
       "importance": 0.0,
-      "gini_importance": 9e-05
+      "gini_importance": 8e-05
     },
     {
       "feature": "is_compound",
-      "importance": 0.00013,
-      "gini_importance": 7e-05
+      "importance": 8e-05,
+      "gini_importance": 4e-05
     }
   ],
   "rep_range_accuracy": [
     {
       "range": "1–5 reps (Heavy Strength)",
-      "count": 1530,
-      "mae": 0.383,
-      "within_1_rep_pct": 95.5
+      "count": 1531,
+      "mae": 0.382,
+      "within_1_rep_pct": 95.9
     },
     {
       "range": "6–10 reps (Hypertrophy/Strength)",
-      "count": 1793,
-      "mae": 0.563,
-      "within_1_rep_pct": 84.7
+      "count": 1777,
+      "mae": 0.567,
+      "within_1_rep_pct": 85.0
     },
     {
       "range": "11–15 reps (Moderate Endurance)",
-      "count": 1049,
-      "mae": 0.844,
-      "within_1_rep_pct": 66.1
+      "count": 1046,
+      "mae": 0.864,
+      "within_1_rep_pct": 65.7
     },
     {
       "range": "16+ reps (High Endurance)",
-      "count": 2636,
-      "mae": 1.516,
-      "within_1_rep_pct": 41.8
+      "count": 2655,
+      "mae": 1.493,
+      "within_1_rep_pct": 41.5
     }
   ],
   "calibration_points": [
     {
       "actual": 7.3,
-      "predicted": 7.23
+      "predicted": 7.55
     },
     {
       "actual": 8.63,
-      "predicted": 9.98
+      "predicted": 10.08
     },
     {
       "actual": 4.7,
-      "predicted": 5.11
+      "predicted": 5.1
     },
     {
-      "actual": 7.16,
-      "predicted": 7.08
+      "actual": 7.25,
+      "predicted": 6.91
     },
     {
-      "actual": 16.24,
-      "predicted": 18.51
+      "actual": 15.28,
+      "predicted": 17.98
     },
     {
-      "actual": 6.19,
-      "predicted": 7.24
+      "actual": 6.55,
+      "predicted": 7.41
     },
     {
       "actual": 22.33,
-      "predicted": 20.13
+      "predicted": 20.02
     },
     {
       "actual": 31.3,
-      "predicted": 29.86
+      "predicted": 30.38
     },
     {
-      "actual": 15.92,
-      "predicted": 16.33
+      "actual": 16.03,
+      "predicted": 15.98
     },
     {
       "actual": 3.79,
-      "predicted": 3.51
+      "predicted": 3.53
     },
     {
-      "actual": 19.92,
-      "predicted": 17.4
+      "actual": 20.29,
+      "predicted": 18.33
     },
     {
       "actual": 4.69,
-      "predicted": 4.62
+      "predicted": 4.6
     },
     {
       "actual": 16.15,
-      "predicted": 15.33
+      "predicted": 14.93
     },
     {
-      "actual": 8.49,
-      "predicted": 8.54
+      "actual": 7.78,
+      "predicted": 7.83
     },
     {
       "actual": 6.38,
-      "predicted": 6.8
+      "predicted": 6.52
     },
     {
-      "actual": 2.03,
-      "predicted": 2.33
+      "actual": 2.44,
+      "predicted": 2.77
     },
     {
-      "actual": 3.13,
-      "predicted": 3.92
+      "actual": 3.16,
+      "predicted": 3.72
     },
     {
-      "actual": 12.21,
-      "predicted": 11.42
+      "actual": 12.35,
+      "predicted": 11.49
     },
     {
       "actual": 9.14,
-      "predicted": 8.76
-    },
-    {
-      "actual": 2.08,
-      "predicted": 2.27
-    },
-    {
-      "actual": 3.76,
-      "predicted": 3.96
-    },
-    {
-      "actual": 4.24,
-      "predicted": 4.64
-    },
-    {
-      "actual": 4.0,
-      "predicted": 3.51
-    },
-    {
-      "actual": 7.58,
-      "predicted": 8.51
-    },
-    {
-      "actual": 10.17,
-      "predicted": 9.36
-    },
-    {
-      "actual": 6.31,
-      "predicted": 4.68
-    },
-    {
-      "actual": 2.17,
-      "predicted": 2.6
-    },
-    {
-      "actual": 15.9,
-      "predicted": 17.44
-    },
-    {
-      "actual": 6.05,
-      "predicted": 7.0
-    },
-    {
-      "actual": 2.68,
-      "predicted": 2.54
-    },
-    {
-      "actual": 9.8,
-      "predicted": 9.55
-    },
-    {
-      "actual": 8.91,
-      "predicted": 9.76
-    },
-    {
-      "actual": 5.87,
-      "predicted": 6.47
-    },
-    {
-      "actual": 25.91,
-      "predicted": 25.29
-    },
-    {
-      "actual": 42.0,
-      "predicted": 41.09
-    },
-    {
-      "actual": 5.61,
-      "predicted": 5.03
-    },
-    {
-      "actual": 4.01,
-      "predicted": 4.05
-    },
-    {
-      "actual": 19.9,
-      "predicted": 19.45
-    },
-    {
-      "actual": 15.64,
-      "predicted": 17.92
-    },
-    {
-      "actual": 13.12,
-      "predicted": 14.37
-    },
-    {
-      "actual": 6.32,
-      "predicted": 5.42
-    },
-    {
-      "actual": 24.98,
-      "predicted": 25.03
-    },
-    {
-      "actual": 9.39,
-      "predicted": 8.07
-    },
-    {
-      "actual": 32.11,
-      "predicted": 34.29
-    },
-    {
-      "actual": 6.43,
-      "predicted": 5.27
-    },
-    {
-      "actual": 10.34,
-      "predicted": 11.66
-    },
-    {
-      "actual": 12.88,
-      "predicted": 11.54
-    },
-    {
-      "actual": 13.94,
-      "predicted": 15.51
-    },
-    {
-      "actual": 6.53,
-      "predicted": 6.95
-    },
-    {
-      "actual": 40.24,
-      "predicted": 40.97
-    },
-    {
-      "actual": 2.37,
-      "predicted": 2.93
-    },
-    {
-      "actual": 11.17,
-      "predicted": 14.83
-    },
-    {
-      "actual": 9.74,
-      "predicted": 9.62
-    },
-    {
-      "actual": 10.92,
-      "predicted": 11.18
-    },
-    {
-      "actual": 5.3,
-      "predicted": 3.75
-    },
-    {
-      "actual": 5.95,
-      "predicted": 6.51
-    },
-    {
-      "actual": 25.31,
-      "predicted": 24.6
-    },
-    {
-      "actual": 22.27,
-      "predicted": 22.33
-    },
-    {
-      "actual": 9.47,
       "predicted": 9.22
     },
     {
+      "actual": 2.08,
+      "predicted": 2.12
+    },
+    {
+      "actual": 3.6,
+      "predicted": 4.02
+    },
+    {
+      "actual": 4.24,
+      "predicted": 4.48
+    },
+    {
+      "actual": 4.35,
+      "predicted": 3.84
+    },
+    {
+      "actual": 6.21,
+      "predicted": 7.18
+    },
+    {
+      "actual": 10.17,
+      "predicted": 9.2
+    },
+    {
+      "actual": 6.79,
+      "predicted": 5.03
+    },
+    {
+      "actual": 2.55,
+      "predicted": 3.31
+    },
+    {
+      "actual": 15.9,
+      "predicted": 16.47
+    },
+    {
+      "actual": 6.05,
+      "predicted": 7.13
+    },
+    {
+      "actual": 2.68,
+      "predicted": 2.37
+    },
+    {
+      "actual": 9.8,
+      "predicted": 9.9
+    },
+    {
+      "actual": 8.91,
+      "predicted": 9.75
+    },
+    {
+      "actual": 6.38,
+      "predicted": 6.9
+    },
+    {
+      "actual": 25.91,
+      "predicted": 24.73
+    },
+    {
+      "actual": 42.0,
+      "predicted": 40.99
+    },
+    {
+      "actual": 6.06,
+      "predicted": 5.55
+    },
+    {
+      "actual": 3.67,
+      "predicted": 3.7
+    },
+    {
+      "actual": 19.9,
+      "predicted": 19.22
+    },
+    {
+      "actual": 15.64,
+      "predicted": 17.25
+    },
+    {
+      "actual": 13.12,
+      "predicted": 14.85
+    },
+    {
+      "actual": 6.32,
+      "predicted": 5.47
+    },
+    {
+      "actual": 24.98,
+      "predicted": 25.02
+    },
+    {
+      "actual": 9.44,
+      "predicted": 8.13
+    },
+    {
+      "actual": 31.79,
+      "predicted": 34.74
+    },
+    {
+      "actual": 5.38,
+      "predicted": 4.63
+    },
+    {
+      "actual": 9.41,
+      "predicted": 10.5
+    },
+    {
+      "actual": 13.95,
+      "predicted": 12.71
+    },
+    {
+      "actual": 13.94,
+      "predicted": 15.77
+    },
+    {
+      "actual": 6.53,
+      "predicted": 6.92
+    },
+    {
+      "actual": 40.24,
+      "predicted": 40.78
+    },
+    {
+      "actual": 2.83,
+      "predicted": 3.51
+    },
+    {
+      "actual": 12.76,
+      "predicted": 17.43
+    },
+    {
+      "actual": 9.74,
+      "predicted": 9.4
+    },
+    {
+      "actual": 10.92,
+      "predicted": 10.96
+    },
+    {
+      "actual": 5.3,
+      "predicted": 3.61
+    },
+    {
+      "actual": 6.99,
+      "predicted": 7.41
+    },
+    {
+      "actual": 25.31,
+      "predicted": 24.91
+    },
+    {
+      "actual": 22.27,
+      "predicted": 22.35
+    },
+    {
+      "actual": 8.41,
+      "predicted": 8.24
+    },
+    {
       "actual": 15.72,
-      "predicted": 14.95
+      "predicted": 14.39
     },
     {
       "actual": 5.75,
       "predicted": 5.44
     },
     {
-      "actual": 23.07,
-      "predicted": 24.46
+      "actual": 22.38,
+      "predicted": 24.43
     },
     {
-      "actual": 6.72,
-      "predicted": 6.65
+      "actual": 6.15,
+      "predicted": 5.62
     },
     {
       "actual": 35.15,
-      "predicted": 35.65
+      "predicted": 35.12
     },
     {
       "actual": 12.05,
-      "predicted": 12.24
+      "predicted": 12.33
     },
     {
       "actual": 8.3,
-      "predicted": 6.81
+      "predicted": 6.64
     },
     {
       "actual": 40.79,
-      "predicted": 39.27
+      "predicted": 39.19
     },
     {
       "actual": 4.55,
-      "predicted": 4.75
+      "predicted": 4.72
     },
     {
-      "actual": 8.6,
-      "predicted": 7.51
+      "actual": 9.49,
+      "predicted": 8.34
     },
     {
       "actual": 28.8,
-      "predicted": 27.35
+      "predicted": 27.27
     },
     {
-      "actual": 12.13,
-      "predicted": 12.91
+      "actual": 10.19,
+      "predicted": 10.94
     },
     {
-      "actual": 3.0,
-      "predicted": 3.3
+      "actual": 3.32,
+      "predicted": 3.92
     },
     {
-      "actual": 18.83,
-      "predicted": 21.39
+      "actual": 20.89,
+      "predicted": 23.08
     },
     {
-      "actual": 11.35,
-      "predicted": 11.1
+      "actual": 10.47,
+      "predicted": 10.28
     },
     {
-      "actual": 28.98,
-      "predicted": 33.16
+      "actual": 28.86,
+      "predicted": 32.77
     },
     {
       "actual": 22.27,
-      "predicted": 22.64
+      "predicted": 21.47
     },
     {
-      "actual": 4.85,
-      "predicted": 5.63
+      "actual": 4.02,
+      "predicted": 5.13
     },
     {
-      "actual": 15.07,
-      "predicted": 14.3
+      "actual": 14.99,
+      "predicted": 15.14
     },
     {
-      "actual": 11.79,
-      "predicted": 11.93
+      "actual": 11.94,
+      "predicted": 12.03
     },
     {
-      "actual": 23.62,
-      "predicted": 22.74
+      "actual": 24.34,
+      "predicted": 24.05
     },
     {
-      "actual": 19.6,
-      "predicted": 20.67
+      "actual": 19.4,
+      "predicted": 19.94
     },
     {
       "actual": 4.35,
-      "predicted": 4.93
+      "predicted": 4.75
     },
     {
       "actual": 18.88,
-      "predicted": 18.7
+      "predicted": 19.24
     },
     {
       "actual": 15.17,
-      "predicted": 18.03
+      "predicted": 17.61
     },
     {
       "actual": 15.41,
-      "predicted": 13.75
+      "predicted": 13.95
     },
     {
       "actual": 20.83,
-      "predicted": 21.93
+      "predicted": 22.54
     },
     {
-      "actual": 5.14,
-      "predicted": 5.83
+      "actual": 5.18,
+      "predicted": 5.69
     },
     {
       "actual": 42.0,
       "predicted": 42.0
     },
     {
-      "actual": 7.92,
-      "predicted": 7.74
+      "actual": 8.14,
+      "predicted": 7.99
     },
     {
-      "actual": 13.65,
-      "predicted": 13.45
+      "actual": 12.24,
+      "predicted": 12.61
     },
     {
-      "actual": 14.0,
-      "predicted": 12.62
+      "actual": 14.17,
+      "predicted": 13.3
     },
     {
-      "actual": 20.73,
-      "predicted": 20.41
+      "actual": 20.88,
+      "predicted": 21.71
     },
     {
       "actual": 27.07,
-      "predicted": 27.88
+      "predicted": 27.25
     },
     {
-      "actual": 5.82,
-      "predicted": 6.73
+      "actual": 6.24,
+      "predicted": 7.3
     },
     {
-      "actual": 4.31,
-      "predicted": 4.73
+      "actual": 5.04,
+      "predicted": 5.68
     },
     {
       "actual": 4.71,
-      "predicted": 4.34
+      "predicted": 4.29
     },
     {
       "actual": 30.43,
-      "predicted": 31.59
+      "predicted": 32.3
     },
     {
       "actual": 3.21,
-      "predicted": 3.91
+      "predicted": 3.97
     },
     {
       "actual": 8.66,
-      "predicted": 7.26
+      "predicted": 7.8
     },
     {
-      "actual": 18.95,
-      "predicted": 17.82
+      "actual": 22.04,
+      "predicted": 19.87
     },
     {
-      "actual": 5.91,
-      "predicted": 5.78
+      "actual": 5.46,
+      "predicted": 4.88
     },
     {
       "actual": 27.49,
-      "predicted": 27.23
+      "predicted": 25.96
     },
     {
-      "actual": 13.08,
-      "predicted": 12.24
+      "actual": 11.65,
+      "predicted": 11.35
     },
     {
-      "actual": 30.45,
-      "predicted": 32.96
+      "actual": 30.08,
+      "predicted": 34.31
     },
     {
-      "actual": 3.7,
-      "predicted": 3.47
+      "actual": 3.66,
+      "predicted": 3.31
     },
     {
-      "actual": 9.7,
-      "predicted": 10.67
+      "actual": 10.62,
+      "predicted": 11.3
     },
     {
-      "actual": 5.47,
-      "predicted": 5.32
+      "actual": 5.55,
+      "predicted": 5.48
     },
     {
       "actual": 7.39,
-      "predicted": 8.03
+      "predicted": 7.96
     },
     {
       "actual": 7.02,
-      "predicted": 7.03
+      "predicted": 6.9
     },
     {
       "actual": 10.82,
-      "predicted": 10.67
+      "predicted": 10.84
     },
     {
-      "actual": 5.79,
-      "predicted": 5.79
+      "actual": 6.09,
+      "predicted": 6.1
     },
     {
-      "actual": 32.76,
-      "predicted": 30.37
+      "actual": 31.11,
+      "predicted": 28.98
     },
     {
-      "actual": 9.27,
-      "predicted": 8.51
+      "actual": 10.42,
+      "predicted": 9.78
     },
     {
       "actual": 9.26,
-      "predicted": 9.09
+      "predicted": 8.82
     },
     {
-      "actual": 11.07,
-      "predicted": 10.77
+      "actual": 11.29,
+      "predicted": 11.12
     },
     {
-      "actual": 7.95,
-      "predicted": 8.29
+      "actual": 8.84,
+      "predicted": 8.87
     },
     {
       "actual": 2.21,
-      "predicted": 2.64
+      "predicted": 2.88
     },
     {
       "actual": 3.22,
-      "predicted": 3.91
+      "predicted": 3.68
     },
     {
       "actual": 12.81,
-      "predicted": 12.23
+      "predicted": 12.32
     },
     {
-      "actual": 13.53,
-      "predicted": 14.82
+      "actual": 16.06,
+      "predicted": 16.64
     },
     {
-      "actual": 41.83,
-      "predicted": 36.94
+      "actual": 41.15,
+      "predicted": 36.4
     },
     {
       "actual": 2.51,
-      "predicted": 2.44
+      "predicted": 2.42
     },
     {
-      "actual": 15.12,
-      "predicted": 14.54
+      "actual": 13.72,
+      "predicted": 13.14
     },
     {
-      "actual": 10.78,
-      "predicted": 12.22
+      "actual": 11.88,
+      "predicted": 13.1
     },
     {
-      "actual": 6.0,
-      "predicted": 6.71
+      "actual": 6.1,
+      "predicted": 6.78
     },
     {
       "actual": 33.14,
-      "predicted": 29.65
+      "predicted": 29.35
     },
     {
-      "actual": 1.71,
-      "predicted": 1.78
+      "actual": 2.15,
+      "predicted": 2.26
     },
     {
-      "actual": 4.95,
-      "predicted": 4.28
+      "actual": 5.53,
+      "predicted": 4.65
     },
     {
       "actual": 11.56,
-      "predicted": 12.12
+      "predicted": 12.86
     },
     {
-      "actual": 2.16,
-      "predicted": 2.17
+      "actual": 1.7,
+      "predicted": 1.12
     },
     {
-      "actual": 15.16,
-      "predicted": 15.13
+      "actual": 16.24,
+      "predicted": 16.84
     },
     {
-      "actual": 3.36,
-      "predicted": 3.67
+      "actual": 3.42,
+      "predicted": 3.7
     },
     {
-      "actual": 7.52,
-      "predicted": 6.99
+      "actual": 8.37,
+      "predicted": 7.37
     },
     {
-      "actual": 26.85,
-      "predicted": 28.36
+      "actual": 29.54,
+      "predicted": 30.49
     },
     {
       "actual": 31.52,
-      "predicted": 29.5
+      "predicted": 29.26
     },
     {
       "actual": 2.04,
-      "predicted": 2.32
+      "predicted": 2.49
     },
     {
-      "actual": 3.51,
-      "predicted": 3.64
+      "actual": 3.81,
+      "predicted": 3.99
     },
     {
       "actual": 25.47,
-      "predicted": 25.15
+      "predicted": 24.89
     },
     {
-      "actual": 8.45,
-      "predicted": 8.08
+      "actual": 8.52,
+      "predicted": 8.18
     },
     {
       "actual": 12.87,
-      "predicted": 13.35
+      "predicted": 13.12
     },
     {
-      "actual": 13.47,
-      "predicted": 12.91
+      "actual": 13.34,
+      "predicted": 13.02
     },
     {
       "actual": 12.39,
-      "predicted": 13.98
+      "predicted": 13.69
     },
     {
       "actual": 11.38,
-      "predicted": 12.11
+      "predicted": 11.59
     },
     {
       "actual": 6.62,
-      "predicted": 6.91
+      "predicted": 6.93
     },
     {
-      "actual": 13.71,
-      "predicted": 14.31
+      "actual": 13.74,
+      "predicted": 14.6
     },
     {
       "actual": 29.85,
-      "predicted": 28.64
+      "predicted": 28.93
     },
     {
       "actual": 31.74,
-      "predicted": 29.63
+      "predicted": 29.74
     },
     {
       "actual": 6.66,
-      "predicted": 6.33
+      "predicted": 6.46
     },
     {
-      "actual": 6.41,
-      "predicted": 6.95
+      "actual": 7.12,
+      "predicted": 7.4
     },
     {
-      "actual": 2.51,
-      "predicted": 2.34
+      "actual": 3.04,
+      "predicted": 2.51
     },
     {
       "actual": 3.33,
-      "predicted": 3.74
+      "predicted": 3.72
     },
     {
       "actual": 7.51,
-      "predicted": 6.08
+      "predicted": 5.8
     },
     {
-      "actual": 2.7,
-      "predicted": 3.03
+      "actual": 2.71,
+      "predicted": 2.83
     },
     {
       "actual": 6.45,
-      "predicted": 6.39
+      "predicted": 6.21
     },
     {
       "actual": 16.12,
-      "predicted": 17.22
+      "predicted": 17.21
     },
     {
-      "actual": 10.58,
-      "predicted": 10.82
+      "actual": 10.67,
+      "predicted": 10.79
     },
     {
-      "actual": 10.77,
-      "predicted": 10.04
+      "actual": 9.59,
+      "predicted": 9.11
     },
     {
-      "actual": 5.96,
-      "predicted": 6.76
+      "actual": 6.8,
+      "predicted": 7.34
     },
     {
-      "actual": 37.21,
-      "predicted": 32.68
+      "actual": 34.26,
+      "predicted": 30.68
     },
     {
       "actual": 14.11,
-      "predicted": 13.83
+      "predicted": 13.24
     },
     {
       "actual": 14.55,
-      "predicted": 14.67
+      "predicted": 14.45
     },
     {
       "actual": 6.02,
-      "predicted": 6.5
+      "predicted": 6.34
     },
     {
-      "actual": 3.31,
-      "predicted": 3.19
+      "actual": 3.59,
+      "predicted": 3.36
     },
     {
       "actual": 12.7,
-      "predicted": 12.85
+      "predicted": 12.88
     },
     {
-      "actual": 1.56,
-      "predicted": 1.09
+      "actual": 1.6,
+      "predicted": 1.15
     },
     {
-      "actual": 2.74,
-      "predicted": 3.38
+      "actual": 2.99,
+      "predicted": 3.7
     },
     {
-      "actual": 7.03,
-      "predicted": 7.6
+      "actual": 7.58,
+      "predicted": 7.86
     },
     {
-      "actual": 7.95,
-      "predicted": 8.58
+      "actual": 8.74,
+      "predicted": 8.86
     },
     {
       "actual": 7.7,
@@ -869,43 +869,43 @@
     },
     {
       "actual": 3.9,
-      "predicted": 3.47
+      "predicted": 3.44
     },
     {
       "actual": 3.86,
       "predicted": 3.38
     },
     {
-      "actual": 9.12,
-      "predicted": 8.78
+      "actual": 10.32,
+      "predicted": 9.98
     },
     {
-      "actual": 2.07,
-      "predicted": 1.92
+      "actual": 2.43,
+      "predicted": 2.11
     },
     {
       "actual": 2.48,
-      "predicted": 3.05
+      "predicted": 2.93
     },
     {
       "actual": 3.55,
-      "predicted": 3.04
+      "predicted": 2.91
     },
     {
-      "actual": 31.26,
-      "predicted": 35.25
+      "actual": 30.87,
+      "predicted": 35.18
     },
     {
-      "actual": 13.77,
-      "predicted": 14.4
+      "actual": 11.53,
+      "predicted": 12.16
     },
     {
       "actual": 26.84,
-      "predicted": 27.44
+      "predicted": 27.26
     },
     {
-      "actual": 10.67,
-      "predicted": 9.74
+      "actual": 9.82,
+      "predicted": 8.92
     }
   ],
   "references": [
@@ -946,5 +946,5 @@
       "finding": "Classic load-repetition formulas accurate in low-to-moderate repetition brackets (<=10 reps)."
     }
   ],
-  "model_bundle_kb": 219.6
+  "model_bundle_kb": 219.8
 }
